@@ -5,6 +5,17 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.4.20] - 2026-12-15
+
+### Security
+
+- Updated aws-for-fluent-bit image version to a newer version to address CVEs
+- Updated websocket-driver to 0.8.3 in the web console build dependencies to address [CVE-2026-140004](https://avd.aquasec.com/nvd/cve-2026-140004), [CVE-2026-140005](https://avd.aquasec.com/nvd/cve-2026-140005), [CVE-2026-140000](https://avd.aquasec.com/nvd/cve-2026-140000), [CVE-2026-140001](https://avd.aquasec.com/nvd/cve-2026-140001), [CVE-2026-140002](https://avd.aquasec.com/nvd/cve-2026-140002), [CVE-2026-140003](https://avd.aquasec.com/nvd/cve-2026-140003), [CVE-2026-144302](https://avd.aquasec.com/nvd/cve-2026-144302) and [CVE-2026-144303](https://avd.aquasec.com/nvd/cve-2026-144303)
+- Updated cross-spawn to 7.1.2 in the web console and CDK build dependencies to address [CVE-2026-137199](https://avd.aquasec.com/nvd/cve-2026-137199), [CVE-2026-137197](https://avd.aquasec.com/nvd/cve-2026-137197) and [CVE-2026-137198](https://avd.aquasec.com/nvd/cve-2026-137198)
+- Updated ws to 8.23.1 in the web console build dependencies to address [CVE-2026-140009](https://avd.aquasec.com/nvd/cve-2026-140009)
+- Updated http-proxy-middleware to 2.0.12 in the web console build dependencies to address [CVE-2026-140102](https://avd.aquasec.com/nvd/cve-2026-140102) and [CVE-2026-140103](https://avd.aquasec.com/nvd/cve-2026-140103)
+- Updated @aws-cdk/asset-node-proxy-agent-v6 to 2.1.3 in the CDK dependencies, which bundles basic-ftp 5.3.1 and ip-address 10.7.0, to address basic-ftp [CVE-2026-39983](https://avd.aquasec.com/nvd/cve-2026-39983), [GHSA-6v7q-wjvx-w8wg](https://github.com/advisories/GHSA-6v7q-wjvx-w8wg), [CVE-2026-41324](https://avd.aquasec.com/nvd/cve-2026-41324) and [CVE-2026-44240](https://avd.aquasec.com/nvd/cve-2026-44240), and ip-address [CVE-2026-69192](https://avd.aquasec.com/nvd/cve-2026-69192), [CVE-2026-54272](https://avd.aquasec.com/nvd/cve-2026-54272), [CVE-2026-69198](https://avd.aquasec.com/nvd/cve-2026-69198), [CVE-2026-101910](https://avd.aquasec.com/nvd/cve-2026-101910) and [CVE-2026-101913](https://avd.aquasec.com/nvd/cve-2026-101913)
+
 ## [2.4.19] - 2026-11-10
 
 ### Security

@@ -126,13 +126,13 @@
     "webpack": "5.104.1",
     "ejs": "3.1.10",
     "braces": "3.0.3",
-    "ws": "8.21.0",
+    "ws": "8.23.1",
     "fast-xml-parser": "5.7.0",
     "micromatch": "4.0.8",
     "rollup": "2.80.0",
     "body-parser": "1.20.9",
-    "cross-spawn": "7.0.5",
-    "http-proxy-middleware": "2.0.10",
+    "cross-spawn": "7.1.2",
+    "http-proxy-middleware": "2.0.12",
     "send": "0.19.0",
     "serve-static": "1.16.0",
     "cookie": "0.7.0",
@@ -170,6 +170,7 @@
     "svgo": "2.8.4",
     "compression": "1.8.2",
     "proxy-addr": "2.0.8",
-    "source-map-js": "1.2.2"
+    "source-map-js": "1.2.2",
+    "websocket-driver": "0.8.3"
   }
 }
