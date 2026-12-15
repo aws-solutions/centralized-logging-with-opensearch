@@ -1,7 +1,7 @@
 {
   "name": "centralized-logging-with-opensearch",
   "description": "Centralized logging with opensearch (SO8025)",
-  "version": "2.4.19",
+  "version": "2.4.20",
   "license": "Apache-2.0",
   "author": {
     "name": "Amazon Web Services",
@@ -41,11 +41,11 @@
   },
   "dependencies": {
     "@aws-cdk/aws-appsync-alpha": "2.59.0-alpha.0",
-    "@aws-cdk/aws-glue-alpha": "~2.273.0-alpha.0",
-    "@aws-solutions-constructs/aws-cloudfront-s3": "~2.84.0",
-    "@aws-solutions-constructs/aws-cloudfront-oai-s3": "~2.84.0",
-    "aws-cdk": "~2.1145.0",
-    "aws-cdk-lib": "~2.273.0",
+    "@aws-cdk/aws-glue-alpha": "~2.274.0-alpha.0",
+    "@aws-solutions-constructs/aws-cloudfront-s3": "~2.107.1",
+    "@aws-solutions-constructs/aws-cloudfront-oai-s3": "~2.107.1",
+    "aws-cdk": "~2.1150.0",
+    "aws-cdk-lib": "~2.279.0",
     "constructs": "^10.4.2",
     "source-map-support": "0.5.21"
   },
