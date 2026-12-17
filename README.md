@@ -3,8 +3,7 @@ CloudWatch's new unified data management and analytics capabilities](https://aws
 
 **For customers in the Amazon Web Services China (Ningxia) Region: Support for Amazon CloudFront in the Amazon Web Services China (Ningxia) Region will end on May 31, 2027, with no new customers accepted after September 30, 2026 (see the [End of support notice](https://www.amazonaws.cn/en/cloudfront/#end-of-support-notice) for details). Because Centralized Logging with OpenSearch depends on Amazon CloudFront, it will follow similar end of support dates in this Region:**
 
-- **No new customers will be accepted after September 30, 2026.**
-- **AWS support for Centralized Logging with OpenSearch ends in December 2026. Customers assume responsibility for maintenance and service or API-related updates.**
+- **AWS support for Centralized Logging with OpenSearch has ended. Customers assume responsibility for maintenance and service or API-related updates.**
 - **Existing deployments will continue to run until May 31, 2027.**
 
 # Centralized Logging with OpenSearch
